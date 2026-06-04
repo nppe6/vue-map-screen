@@ -1,0 +1,17 @@
+@theme {
+  /* 主色 */
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-secondary: #8b5cf6;
+
+  /* 字体 */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Z-index */
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-tooltip: 1060;
+}

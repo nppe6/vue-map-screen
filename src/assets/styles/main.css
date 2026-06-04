@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+@import './theme.css';
+@import './globals.css';
+@import 'animate.css';
+
+@import '../fonts/DincorosBlack/result.css';
+@import '../fonts/DouyuFont/result.css';
