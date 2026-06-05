@@ -1,20 +1,24 @@
 # Vue Screen Starter
 
+## 效果
+
+![alt text](./src/assets/images/image.png)
+
 Vue 3 + Vite + TypeScript 可视化大屏项目模板，内置大屏布局、登录布局、静态路由、ECharts 封装、字体资源、面板组件和分辨率自适应能力。
 
 ## 技术栈
 
-| 分类 | 技术 |
-| --- | --- |
-| 框架 | Vue 3.5、TypeScript 5.9 |
-| 构建 | Vite 7 |
-| 路由 | Vue Router 5 |
-| 状态 | Pinia、pinia-plugin-persistedstate |
-| 图表 | ECharts 6 |
-| 3D/动画 | Three.js、GSAP、Tween.js、animate.css |
-| 样式 | Tailwind CSS v4、Sass、normalize.css |
-| 工具 | VueUse、dayjs、lodash-es、Axios |
-| 规范 | ESLint、Prettier、commitlint、lint-staged |
+| 分类    | 技术                                      |
+| ------- | ----------------------------------------- |
+| 框架    | Vue 3.5、TypeScript 5.9                   |
+| 构建    | Vite 7                                    |
+| 路由    | Vue Router 5                              |
+| 状态    | Pinia、pinia-plugin-persistedstate        |
+| 图表    | ECharts 6                                 |
+| 3D/动画 | Three.js、GSAP、Tween.js、animate.css     |
+| 样式    | Tailwind CSS v4、Sass、normalize.css      |
+| 工具    | VueUse、dayjs、lodash-es、Axios           |
+| 规范    | ESLint、Prettier、commitlint、lint-staged |
 
 ## 环境要求
 
