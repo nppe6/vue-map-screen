@@ -9,6 +9,7 @@ declare module 'vue' {
   export interface GlobalComponents {
     BaseMap: typeof import('./../src/components/BaseMap/index.vue')['default']
     HelloComponent: typeof import('./../src/components/HelloComponent.vue')['default']
+    MapLabel: typeof import('./../src/components/BaseMap/MapLabel.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
     WidgetPanel: typeof import('./../src/components/WidgetPanel.vue')['default']
